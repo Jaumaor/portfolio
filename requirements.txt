@@ -1,0 +1,3 @@
+# A Vercel instala as dependências Python a partir da raiz do projeto.
+# Fonte única de verdade: backend/requirements.txt.
+-r backend/requirements.txt

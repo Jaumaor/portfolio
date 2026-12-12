@@ -35,7 +35,9 @@ export function Projects() {
         className="grid gap-8 lg:grid-cols-2"
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: true, amount: 0.15 }}
+        // Gatilho pela borda, não por fração: a lista é alta demais no celular para
+        // que 15% dela caibam na tela, e os cards nunca apareceriam.
+        viewport={{ once: true, amount: 'some', margin: '0px 0px -12% 0px' }}
         variants={{ hidden: {}, visible: { transition: { staggerChildren: STAGGER.cards } } }}
       >
         {projects.map((project, index) => (

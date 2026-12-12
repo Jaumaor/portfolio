@@ -16,8 +16,6 @@ Front-end animado em React + Three.js e back-end enxuto em FastAPI, publicados j
   <img src="docs/screenshots/mobile-projetos.jpg" alt="Projetos no celular" width="220" />
 </p>
 
-> As capturas de tela acima são do visual anterior (tema escuro) e precisam ser refeitas.
-
 ## Destaques
 
 Identidade visual "linha de inspeção": papel de prancheta, nanquim, amarelo de segurança e sombras duras — uma referência direta a QA e automação industrial.

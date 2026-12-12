@@ -81,7 +81,7 @@ export function Hero() {
             ) : null}
             <p
               aria-hidden="true"
-              className="pointer-events-none absolute left-[6%] top-[52%] hidden -rotate-3 font-mono text-xs text-ink/70 xl:block"
+              className="pointer-events-none absolute left-[13%] top-[27%] hidden -rotate-3 font-mono text-xs text-ink/70 xl:block"
             >
               {inspectionLine.annotation[0]}
               <br />

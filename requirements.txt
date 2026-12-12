@@ -1,3 +1,12 @@
-# A Vercel instala as dependências Python a partir da raiz do projeto.
-# Fonte única de verdade: backend/requirements.txt.
--r backend/requirements.txt
+# Dependências Python lidas pela Vercel (ela procura este arquivo na raiz).
+# O parser da Vercel não aceita "-r outro-arquivo.txt", então as versões
+# ficam repetidas aqui. Mantenha em sincronia com backend/requirements.txt
+# (usado no desenvolvimento local e no Dockerfile).
+fastapi==0.143.0
+starlette==1.8.0
+pydantic==2.14.1
+pydantic-settings==2.15.0
+email-validator==2.3.0
+python-dotenv==1.2.4
+httpx==0.28.1
+uvicorn==0.54.0
